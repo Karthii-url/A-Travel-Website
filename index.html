@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find your next getaway with Sunny Side Travels. Explore destinations and travel packages made for curious adventurers.">
+  <title>Sunny Side Travels | Find your happy place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Sunny Side Travels home">
+        <span class="brand-mark" aria-hidden="true">☀</span>
+        <span>sunny<span class="brand-accent">side</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="primary-menu">
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Packages</a>
+        <a class="nav-contact" href="#contact">Plan your trip <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=2000&amp;q=85" alt="Golden sunlight over a mountain lake and green valley">
+      <div class="hero-shade"></div>
+      <div class="hero-content container">
+        <p class="eyebrow hero-eyebrow"><span aria-hidden="true">✦</span> A little more wonder, every day</p>
+        <h1 id="hero-title">Go find your<br><span>happy place.</span></h1>
+        <p class="hero-copy">Big views, new flavours, and stories you'll tell forever. Your next favourite place is closer than you think.</p>
+        <a class="button button-coral" href="#destinations">Explore destinations <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-note"><span aria-hidden="true">✳</span> Your next adventure starts here</div>
+    </section>
+
+    <section class="intro section-pad" aria-labelledby="intro-title">
+      <div class="container intro-inner">
+        <p class="eyebrow">Good trips. Great memories.</p>
+        <h2 id="intro-title">The world is waiting.<br><span>Let’s make a plan.</span></h2>
+        <p>Whether you’re after slow mornings by the sea or a little mountain magic, we’ve picked a few places you’ll love.</p>
+      </div>
+    </section>
+
+    <section class="destinations section-pad" id="destinations" aria-labelledby="destinations-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Places worth the journey</p>
+            <h2 id="destinations-title">Pick your kind of <span>paradise.</span></h2>
+          </div>
+          <label class="search-box">
+            <span class="visually-hidden">Search destinations by name</span>
+            <span aria-hidden="true">⌕</span>
+            <input id="destination-search" type="search" placeholder="Search destinations..." autocomplete="off">
+          </label>
+        </div>
+        <div class="destination-grid" id="destination-grid">
+          <article class="destination-card" data-search="bali indonesia beaches temples rice terraces">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&amp;fit=crop&amp;w=850&amp;q=80" alt="Traditional Balinese temple surrounded by tropical greenery" loading="lazy">
+              <span class="card-tag">Island time</span>
+            </div>
+            <div class="destination-info">
+              <p class="location"><span aria-hidden="true">⌖</span> Indonesia</p>
+              <h3>Bali</h3>
+              <p>Rice terraces, hidden waterfalls, and sunsets that make you forget to check your phone.</p>
+              <a href="#contact" class="text-link">Let's go <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="destination-card" data-search="amalfi coast italy seaside colorful villages food">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1533587851505-d119e13fa0d7?auto=format&amp;fit=crop&amp;w=850&amp;q=80" alt="Colourful houses perched above the Amalfi Coast" loading="lazy">
+              <span class="card-tag">La dolce vita</span>
+            </div>
+            <div class="destination-info">
+              <p class="location"><span aria-hidden="true">⌖</span> Italy</p>
+              <h3>Amalfi Coast</h3>
+              <p>Little seaside villages, long lunches, and the kind of blue you’ll dream about later.</p>
+              <a href="#contact" class="text-link">Let's go <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="destination-card" data-search="banff canada mountains lakes nature">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1503614472-8c93d56cd6b0?auto=format&amp;fit=crop&amp;w=850&amp;q=80" alt="Turquoise mountain lake surrounded by the Canadian Rockies" loading="lazy">
+              <span class="card-tag">Mountain magic</span>
+            </div>
+            <div class="destination-info">
+              <p class="location"><span aria-hidden="true">⌖</span> Canada</p>
+              <h3>Banff</h3>
+              <p>Wake up to mountain air, glacial lakes, and trails with a view around every bend.</p>
+              <a href="#contact" class="text-link">Let's go <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="destination-card" data-search="kyoto japan culture temples gardens city">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&amp;fit=crop&amp;w=850&amp;q=80" alt="Quiet Kyoto street lined with traditional wooden houses" loading="lazy">
+              <span class="card-tag">A slower rhythm</span>
+            </div>
+            <div class="destination-info">
+              <p class="location"><span aria-hidden="true">⌖</span> Japan</p>
+              <h3>Kyoto</h3>
+              <p>Find your quiet among lantern-lit lanes, lovely gardens, and tiny tea houses.</p>
+              <a href="#contact" class="text-link">Let's go <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="no-results" id="no-results" hidden>No destinations found. Try another name, like “Bali” or “Kyoto”.</p>
+      </div>
+    </section>
+
+    <section class="packages section-pad" id="packages" aria-labelledby="packages-title">
+      <div class="container">
+        <div class="section-heading packages-heading">
+          <div>
+            <p class="eyebrow">A little help goes a long way</p>
+            <h2 id="packages-title">Good trips, <span>all figured out.</span></h2>
+          </div>
+          <p>Thoughtful little getaways, with the good stuff already taken care of.</p>
+        </div>
+        <div class="package-grid">
+          <article class="package-card">
+            <div class="package-icon" aria-hidden="true">🌴</div>
+            <p class="package-label">For the beach dreamers</p>
+            <h3>Island daydream</h3>
+            <p>Easy island days, a cosy stay, and plenty of time to do absolutely nothing.</p>
+            <div class="package-bottom"><span><strong>$899</strong> <small>/ person</small></span><span class="duration">5 days · 4 nights</span></div>
+          </article>
+          <article class="package-card package-featured">
+            <span class="popular-label">A favourite</span>
+            <div class="package-icon" aria-hidden="true">🏔️</div>
+            <p class="package-label">For the fresh-air people</p>
+            <h3>Mountain reset</h3>
+            <p>Big mountain views, a guided trail, and evenings made for a warm drink.</p>
+            <div class="package-bottom"><span><strong>$1,249</strong> <small>/ person</small></span><span class="duration">7 days · 6 nights</span></div>
+          </article>
+          <article class="package-card">
+            <div class="package-icon" aria-hidden="true">🏮</div>
+            <p class="package-label">For the curious wanderers</p>
+            <h3>Culture &amp; colour</h3>
+            <p>Get to know the local favourites, tucked-away streets, and delicious bites.</p>
+            <div class="package-bottom"><span><strong>$1,099</strong> <small>/ person</small></span><span class="duration">6 days · 5 nights</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">Your next chapter, somewhere new</p>
+          <h2 id="contact-title">Let’s make it <span>happen.</span></h2>
+          <p>Tell us where you’ve been dreaming of. We’ll help you find a trip that feels just right.</p>
+          <div class="contact-note"><span aria-hidden="true">✦</span><span>No pressure, no fuss. Just a friendly hello.</span></div>
+        </div>
+        <form class="enquiry-form" id="enquiry-form">
+          <div class="form-heading">
+            <h3>Start with a little hello</h3>
+            <p>We’ll get back to you with some ideas.</p>
+          </div>
+          <div class="form-field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" placeholder="e.g. Alex Morgan" required minlength="2" autocomplete="name">
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+          </div>
+          <div class="form-field">
+            <label for="destination">Where would you like to go?</label>
+            <select id="destination" name="destination" required>
+              <option value="" disabled selected>Choose a destination</option>
+              <option value="Bali">Bali, Indonesia</option>
+              <option value="Amalfi Coast">Amalfi Coast, Italy</option>
+              <option value="Banff">Banff, Canada</option>
+              <option value="Kyoto">Kyoto, Japan</option>
+              <option value="Not sure yet">I’m still dreaming</option>
+            </select>
+          </div>
+          <button class="button button-coral submit-button" type="submit">Send my enquiry <span aria-hidden="true">→</span></button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">☀</span><span>sunny<span class="brand-accent">side</span></span></a>
+      <p>Made for the love of getting out there. <span aria-hidden="true">✦</span></p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
